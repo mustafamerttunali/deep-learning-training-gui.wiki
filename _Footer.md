@@ -1,3 +1,2 @@
-***
-_Mustafa Mert Tunalı_
+# Mustafa Mert Tunalı
 
